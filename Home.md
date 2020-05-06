@@ -5,7 +5,7 @@ Find two lines, which together with x-axis forms a container, such that the cont
 
 Note: You may not slant the container and n is at least 2.
 This program deals with:
-- using vector of integers
-- using vector of a structure for the co-ordinate geometry 'point'
+- using a vector of integers
+- using a vector of a structure for the co-ordinate geometry 'point'
 
  
